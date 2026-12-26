@@ -1,0 +1,1 @@
+(()=>{const d=document.createElement('div');d.textContent='✅ نظام التحديث يعمل';d.style.cssText='position:fixed;bottom:110px;left:20%;right:20%;z-index:9999;background:#15803d;color:#fff;padding:10px;border-radius:16px;text-align:center';document.body.append(d);setTimeout(()=>d.remove(),4000)})();
