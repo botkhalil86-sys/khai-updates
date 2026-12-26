@@ -1,12 +1,12 @@
 {
-  "version": "8.3",
-  "versionName": "8.3",
-  "versionCode": 83,
+  "version": "8.4",
+  "versionName": "8.4",
+  "versionCode": 84,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "size": 6392935,
-  "sha256": "e8473b28ca87e440c9517b559b7ac5c661f9160ad7d2a4ede59b9cab791babb7",
+  "sha256": "f5dde5682c4badb62e3d6fb4654ea06e164a39c88017f8195c15703432c1c576",
   "forceUpdate": true,
-  "notes": "دخول Google أسرع، ردود أسرع، كلمة سر من 4 أحرف، لون خطوط الميكروفون، تعليمات جديدة للمساعد، محرر صور مجاني في الاستوديو",
-  "releasedAt": "2026-12-26T22:14:03+00:00"
+  "notes": "إصلاح بقاء دائرة التحميل بعد الدخول بحساب Google. دخول Google أسرع، ردود أسرع، كلمة سر من 4 أحرف، لون خطوط الميكروفون، تعليمات جديدة للمساعد، محرر صور مجاني في الاستوديو",
+  "releasedAt": "2026-12-26T22:36:07+00:00"
 }
