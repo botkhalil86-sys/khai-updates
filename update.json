@@ -1,1 +1,12 @@
-{"versionCode": 82, "versionName": "8.2", "notes": "KHAI Ultimate 8.2", "size": 6388777}
+{
+  "version": "8.3",
+  "versionName": "8.3",
+  "versionCode": 83,
+  "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
+  "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
+  "size": 6392935,
+  "sha256": "e8473b28ca87e440c9517b559b7ac5c661f9160ad7d2a4ede59b9cab791babb7",
+  "forceUpdate": true,
+  "notes": "دخول Google أسرع، ردود أسرع، كلمة سر من 4 أحرف، لون خطوط الميكروفون، تعليمات جديدة للمساعد، محرر صور مجاني في الاستوديو",
+  "releasedAt": "2026-12-26T22:14:03+00:00"
+}
