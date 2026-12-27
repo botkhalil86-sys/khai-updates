@@ -1,12 +1,12 @@
 {
-  "version": "8.9",
-  "versionName": "8.9",
-  "versionCode": 89,
+  "version": "9.1",
+  "versionName": "9.1",
+  "versionCode": 91,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
-  "size": 6409439,
-  "sha256": "2f05a8b57afbbed6a7b68e9a1e6889f3a5a1cf3f058e82314b3ffbc983dbde41",
+  "size": 6593821,
+  "sha256": "d50057c6426986418819a7cf6e0f140a0429347c075f9772bb62bb11798530ee",
   "forceUpdate": true,
-  "notes": "كبسولة زجاجية جديدة بأمواج البحر. فعّلها من إمكانية الوصول ← KHAI Bubble، ثم قل Hi AI.",
-  "releasedAt": "2026-12-27T10:43:11+00:00"
+  "notes": "صفحة جديدة لتفعيل كبسولة Hi AI من داخل التطبيق.",
+  "releasedAt": "2026-12-27T11:10:00+00:00"
 }
