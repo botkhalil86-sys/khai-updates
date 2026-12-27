@@ -1,12 +1,12 @@
 {
-  "version": "8.5",
-  "versionName": "8.5",
-  "versionCode": 85,
+  "version": "8.6",
+  "versionName": "8.6",
+  "versionCode": 86,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
-  "size": 6392996,
-  "sha256": "4f6d5cd5d713da29263ba76a08ae749035dee199e1ecf2de4f9a068a7dec4243",
+  "size": 6393055,
+  "sha256": "5a6c6f7ba2a741d322da5015635730c18f21cccdd3f23f87540696b3a4e9c73d",
   "forceUpdate": true,
-  "notes": "تصميم أزرق جديد، أزرار اقتراحات، سهم إرسال أكبر، محرر صور مجاني، تحسينات دخول Google",
-  "releasedAt": "2026-12-27T09:10:48+00:00"
+  "notes": "فقاعة صوتية بجانب الكاميرا: خفض الصوت مرتين لتشغيلها، تفتح التطبيقات وتلتقط الشاشة بالصوت",
+  "releasedAt": "2026-12-27T09:59:31+00:00"
 }
