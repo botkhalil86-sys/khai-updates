@@ -1,12 +1,12 @@
 {
-  "version": "9.2",
-  "versionName": "9.2",
-  "versionCode": 92,
+  "version": "9.4",
+  "versionName": "9.4",
+  "versionCode": 94,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
-  "size": 6597917,
-  "sha256": "8d6213f516e57607d09053505032c763ae7d4d7827b7cf6df50e8112b9597c04",
+  "size": 6606168,
+  "sha256": "ea97cb381db8c450ae389153e7b5f51c4790d43d79eaf4fcb625ca1cbbd911c5",
   "forceUpdate": true,
-  "notes": "الكبسولة تظهر فقط عند قول Hi AI، وتختفي بكلمة توقف، مع إصلاح الأوامر وصوت الميكروفون.",
-  "releasedAt": "2026-12-27T11:30:00+00:00"
+  "notes": "فتح أي تطبيق بالاسم، تعرّف صامت، وسجل لمعرفة ما سمعته الكبسولة.",
+  "releasedAt": "2026-12-27T19:10:00+00:00"
 }
