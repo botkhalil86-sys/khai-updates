@@ -1,0 +1,12 @@
+{
+  "version": "9.5.1",
+  "versionName": "9.5.1",
+  "versionCode": 97,
+  "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
+  "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
+  "size": 6438315,
+  "sha256": "f70432a1b9d1bb543435654ceb8b8819cb42b0838f0e4065a52a20189538e2d7",
+  "forceUpdate": true,
+  "notes": "فهم ذكي للأوامر بأي صيغة، وإصلاح عبارات تسجيل الشاشة.",
+  "releasedAt": "2026-12-27T22:43:30+00:00"
+}
