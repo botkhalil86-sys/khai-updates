@@ -1,12 +1,12 @@
 {
-  "version": "9.8",
-  "versionName": "9.8",
-  "versionCode": 100,
+  "version": "10.1",
+  "versionName": "10.1",
+  "versionCode": 103,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
-  "size": 7138858,
-  "sha256": "edde7b9277f72e814a9c6f39ec85e4c06d095cad2804a48d9517c367642e0d3c",
+  "size": 7319146,
+  "sha256": "8032dd5e9fb568c0c7abd41744e10e68c489db072c89b899b14a0e72d6a0835b",
   "forceUpdate": true,
-  "notes": "إضافة اسم الشركة المطورة KH AI.",
-  "releasedAt": "2026-12-29T09:50:20+00:00"
+  "notes": "شاشة ترحيب بجودة أعلى.",
+  "releasedAt": "2026-12-29T10:13:05+00:00"
 }
