@@ -1,12 +1,12 @@
 {
-  "version": "9.6",
-  "versionName": "9.6",
-  "versionCode": 98,
+  "version": "9.8",
+  "versionName": "9.8",
+  "versionCode": 100,
   "apkUrl": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
   "download_url": "https://raw.githubusercontent.com/botkhalil86-sys/khai-updates/main/app.apk",
-  "size": 6864364,
-  "sha256": "83440ee7bfbe3c9fff1a4e97425e0170ca6a975828195822f58ebe901e10d911",
+  "size": 7138858,
+  "sha256": "edde7b9277f72e814a9c6f39ec85e4c06d095cad2804a48d9517c367642e0d3c",
   "forceUpdate": true,
-  "notes": "تطبيقك أصبح Veltrix AI: اسم وأيقونة وشاشة ترحيب جديدة.",
-  "releasedAt": "2026-12-29T09:42:06+00:00"
+  "notes": "إضافة اسم الشركة المطورة KH AI.",
+  "releasedAt": "2026-12-29T09:50:20+00:00"
 }
